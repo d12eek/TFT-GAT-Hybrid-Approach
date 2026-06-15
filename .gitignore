@@ -1,0 +1,79 @@
+# -------------------------
+# Python cache
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# -------------------------
+# Virtual environment
+# -------------------------
+venv/
+.env/
+.venv/
+
+# -------------------------
+# Jupyter Notebook checkpoints
+# -------------------------
+.ipynb_checkpoints/
+
+# -------------------------
+# VS Code settings
+# -------------------------
+.vscode/
+
+# -------------------------
+# OS files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Model checkpoints / weights
+# -------------------------
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.h5
+
+# -------------------------
+# Large processed datasets
+# -------------------------
+processed_data/
+Data/*.parquet
+
+# Datasets
+Data/
+processed_data/
+# -------------------------
+# Training outputs
+# -------------------------
+lightgbm_outputs_baseline/
+xgboost_outputs/
+tft_outputs/
+comparison_outputs/
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+
+# -------------------------
+# Temporary files
+# -------------------------
+temp/
+tmp/
+
+# -------------------------
+# CSV prediction outputs
+# -------------------------
+submission.csv
+
+# -------------------------
+# Python build files
+# -------------------------
+build/
+dist/
+*.egg-info/
